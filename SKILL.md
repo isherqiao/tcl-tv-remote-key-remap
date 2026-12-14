@@ -1,9 +1,9 @@
 ---
 name: tcl-tv-remote-remap
-description: Remap the dedicated brand keys (Bilibili / iQiyi / Shopping) on TCL or Thunderbird Android TVs, redirect the Home experience to the All Apps page, or swap the launcher. Trigger when the user mentions "my TV", "TV remote buttons", "make this key open app X", "change the TV desktop", or "Home button". Contains the full ADB workflow, the CustomKey configuration format, the mandatory HotKey disable step, verification commands, rollback, and a verified dead-end list.
+description: Remap the dedicated brand keys (Bilibili / iQiyi / Shopping) on TCL or FFALCON (Thunderbird, sold as Lei Niao in China) Android TVs, redirect the Home experience to the All Apps page, or swap the launcher. Trigger when the user mentions "my TV", "FFALCON TV", "Thunderbird TV", "TV remote buttons", "make this key open app X", "change the TV desktop", or "Home button". Contains the full ADB workflow, the CustomKey configuration format, the mandatory HotKey disable step, verification commands, rollback, and a verified dead-end list.
 ---
 
-# TCL / Thunderbird TV Remote Key Remapping
+# TCL / FFALCON (Thunderbird) TV Remote Key Remapping
 
 ## When to use
 
@@ -20,7 +20,8 @@ The user wants any of the following on a TCL-based Android TV:
 
 | Item | Value |
 |---|---|
-| Model | TCL Smart TV Pro (device `T966D5`) |
+| Brand | TCL · FFALCON (Thunderbird / Lei Niao) |
+| Model | TCL / FFALCON Smart TV Pro (device `T966D5`) |
 | OS | Android 14 / SDK 34, Amlogic `t6x` |
 | Address | `192.168.1.100:5555` (example; read the real one from the TV network screen) |
 | Stock launcher | `com.tcl.cyberui/.MainActivity` |

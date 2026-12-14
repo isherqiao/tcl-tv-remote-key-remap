@@ -1,8 +1,8 @@
-# TCL / Thunderbird Android TV — Remote Key Remapping
+# TCL / FFALCON (Thunderbird) Android TV — Remote Key Remapping
 
-A field-tested guide for remapping the dedicated brand keys on a TCL-based Android TV (Bilibili / iQiyi / Shopping), and for making them land reliably on the page you actually want.
+A field-tested guide for remapping the dedicated brand keys on a TCL-based Android TV — including **FFALCON** (Thunderbird, the TCL sub-brand sold in China as Lei Niao) — covering the Bilibili / iQiyi / Shopping keys and the ffalcon stock launcher, and making them land reliably on the page you actually want.
 
-Everything here was verified on real hardware over ADB. The dead ends are documented too, so you do not have to rediscover them.
+Everything here was verified on a real **FFALCON / TCL** set over ADB. The dead ends are documented too, so you do not have to rediscover them.
 
 ## TL;DR
 
@@ -12,11 +12,18 @@ Everything here was verified on real hardware over ADB. The dead ends are docume
 - Disabling the vendor `HotKey` package makes the configuration authoritative. Measured 9/9 stable afterwards.
 - Third-party launchers and any self-signed APK **cannot** be installed. The installer gate rejects them at the package manager level.
 
+## Also known as
+
+FFALCON · Thunderbird · Lei Niao (the Chinese brand name, romanized) · TCL Smart TV · TCL Smart TV Pro · FFALCON TV · TCL Google TV · Android TV 14
+
+If your set is sold under the FFALCON badge in China or the Thunderbird badge elsewhere, the firmware and the key handling are the same as the TCL units described here.
+
 ## Tested hardware
 
 | Item | Value |
 |---|---|
-| Model | TCL Smart TV Pro (device `T966D5`) |
+| Brand | TCL · FFALCON (Thunderbird / Lei Niao, China market) |
+| Model | TCL / FFALCON Smart TV Pro (device `T966D5`) |
 | OS | Android 14 / SDK 34 |
 | SoC | Amlogic `t6x` |
 | Root | none (`ro.secure=1`, no `su`) |
